@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Principios de la Transmisión de Datos</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Información personal -->
+    <div class="info-personal">
+        <p><strong>Nombre:</strong> María Teresa Vásquez Cordero</p>
+        <p><strong>CI:</strong> 30741772</p>
+    </div>
+    
+    <!-- Nombre de la materia -->
+    <div class="materia">
+        <h2>Teleprocesos</h2>
+    </div>
+    
+    <!-- Título principal -->
+    <h1 class="titulo-principal">Principios de la Transmisión de Datos</h1>
+    
+    <!-- Índice dinámico -->
+    <div class="indice">
+        <h2>Índice</h2>
+        <ul>
+            <li><a href="#fundamentos-teleinformatica">1. Fundamentos de la Teleinformática</a>
+                <ul>
+                    <li><a href="#definicion-teleinformatica">1.1. Definición y Conceptos Básicos</a></li>
+                    <li><a href="#componentes-esenciales">1.2. Componentes Esenciales del Teleproceso</a></li>
+                </ul>
+            </li>
+            <li><a href="#principios-transmision">2. Principios Clave de la Transmisión de Datos</a>
+                <ul>
+                    <li><a href="#codificacion-modulacion">2.1. Codificación y Modulación</a></li>
+                    <li><a href="#tipos-transmision">2.2. Tipos de Transmisión</a></li>
+                    <li><a href="#modos-operacion">2.3. Modos de Operación</a></li>
+                    <li><a href="#deteccion-errores">2.4. Detección y Corrección de Errores</a></li>
+                    <li><a href="#arquitectura-red">2.5. Arquitectura de Red y Protocolos</a></li>
+                </ul>
+            </li>
+        </ul>
+    </div>
+    
+    <!-- Contenido del informe -->
+    <div class="contenido">
+        <section id="fundamentos-teleinformatica">
+            <h2>1. Fundamentos de la Teleinformática</h2>
+            
+            <div id="definicion-teleinformatica">
+                <h3>1.1. Definición y Conceptos Básicos</h3>
+                <p>La teleinformática, o teleproceso, representa la simbiosis entre las tecnologías de la información y las telecomunicaciones. Su objetivo fundamental es permitir el procesamiento de datos a distancia, transformando la información en una commodity que puede ser generada, transmitida y consumida desde cualquier punto geográfico. Este concepto, que hoy vivimos a través de Internet y la nube, es el resultado de la evolución de sistemas diseñados para conectar terminales "tontas" con mainframes centrales, sentando las bases técnicas de nuestra conectividad moderna.</p>
+            </div>
+            
+            <div id="componentes-esenciales">
+                <h3>1.2. Componentes Esenciales del Teleproceso: El Ecosistema de la Comunicación</h3>
+                <p>Un sistema de teleproceso es un ecosistema donde cada componente desempeña un rol crítico e interdependiente. Podemos visualizarlo como una cadena de valor de la información:</p>
+                
+                <h4>Fuente y Destino</h4>
+                <p>La fuente es el origen primario de la información, el dato en su estado crudo. Puede ser un ser humano tecleando en una terminal, un sensor midiendo temperatura o una aplicación generando un archivo. El destino es el consumidor final de esa información, que puede ser una pantalla mostrando resultados, una base de datos almacenándolos o otro programa procesándolos. La comunicación puede ser unidireccional (de fuente a destino) o bidireccional, donde los roles se intercambian constantemente.</p>
+                
+                <h4>Transmisor y Receptor</h4>
+                <p>El transmisor actúa como el traductor y acondicionador de la información. Su función no es solo enviar, sino transformar los datos de la fuente en una señal electromagnética optimizada para el viaje. Esto implica procesos de codificación, modulación y compresión. El receptor es el intérprete en el otro extremo; debe captar la señal, a menudo débil y distorsionada por el viaje, y realizar el proceso inverso (demodulación, decodificación) para reconstruir los datos originales de manera inteligible para el destino. La fiabilidad de todo el sistema depende críticamente de la precisión de este dúo.</p>
+                
+                <h4>Canal o Medio de Transmisión</h4>
+                <p>Este es el "camino" físico por el que viaja la señal. La elección del medio tiene implicaciones profundas en la velocidad, alcance y costo de la comunicación.</p>
+                
+                <p><strong>Medios Guiados:</strong> Conducen la señal a través de un camino físico definido. El par trenzado (común en redes Ethernet) es económico pero susceptible a interferencias. El cable coaxial ofrece un mayor ancho de banda y blindaje. La fibra óptica, la autopista de alta gama, utiliza pulsos de luz para transmitir enormes volúmenes de datos a largas distancias con inmunidad total a interferencias electromagnéticas.</p>
+                
+                <p><strong>Medios No Guiados:</strong> La señal se propaga de forma inalámbrica a través del espacio. Las ondas de radio (Wi-Fi, Bluetooth), las microondas (enlaces terrestres y satelitales) y la luz infrarroja son ejemplos. Ofrecen una movilidad incomparable, pero están sujetos a obstáculos, condiciones atmosféricas y interferencias de otras señales.</p>
+            </div>
+        </section>
+        
+        <section id="principios-transmision">
+            <h2>2. Principios Clave de la Transmisión de Datos: La Ciencia del Envío de Bits</h2>
+            <p>Para que los bits (0s y 1s) viajen de forma eficaz a través de estos medios, se aplican una serie de principios y técnicas rigurosas.</p>
+            
+            <div id="codificacion-modulacion">
+                <h3>2.1. Codificación y Modulación</h3>
+                <p>Antes de viajar, los datos digitales deben "vestirse" para el medio. Este proceso es fundamental para la integridad de la comunicación.</p>
+                
+                <h4>Codificación de Línea</h4>
+                <p>Se utiliza en medios guiados que transportan señales digitales. Consiste en crear un "diccionario de voltajes" para representar los bits. El esquema Non-Return-to-Zero (NRZ) es simple (voltaje alto para '1', bajo para '0'), pero sufre de problemas de sincronización en largas secuencias del mismo bit. Esquemas más avanzados como Manchester (usado en Ethernet clásica) codifican cada bit con una transición de voltaje en el medio del intervalo de bit, lo que incorpora la señal de reloj en los datos mismos, garantizando una sincronización robusta.</p>
+                
+                <h4>Modulación (Conversión Digital a Analógica)</h4>
+                <p>Cuando el medio es inherentemente analógico (como el espectro radioeléctrico o las líneas telefónicas tradicionales), debemos "montar" los datos digitales sobre una onda portadora analógica. Esto se hace variando uno o más parámetros de la onda portadora:</p>
+                
+                <ul>
+                    <li><strong>ASK (Modulación por Desplazamiento de Amplitud):</strong> Cambia la altura de la onda para representar '0' y '1'. Es simple pero muy sensible al ruido.</li>
+                    <li><strong>FSK (Modulación por Desplazamiento de Frecuencia):</strong> Cambia el tono o frecuencia de la onda. Es más robusta que ASK y se usa en modems de baja velocidad y comunicaciones inalámbricas.</li>
+                    <li><strong>PSK (Modulación por Desplazamiento de Fase):</strong> Cambia la fase de la onda (su punto de inicio). Es muy eficiente y forma la base de modulaciones más complejas.</li>
+                    <li><strong>QAM (Modulación de Amplitud en Cuadratura):</strong> Una sofisticada combinación de ASK y PSK que permite transmitir múltiples bits por cada símbolo o cambio de señal, maximizando drásticamente la cantidad de datos enviados en un ancho de banda determinado. Es la técnica clave en modems de banda ancha como el Wi-Fi y la televisión digital.</li>
+                </ul>
+            </div>
+            
+            <div id="tipos-transmision">
+                <h3>2.2. Tipos de Transmisión</h3>
+                <p>La sincronización entre el transmisor y el receptor es crucial para que este último sepa exactamente cuándo comienza y termina cada bit.</p>
+                
+                <h4>Transmisión Asíncrona</h4>
+                <p>Pensada para comunicaciones simples e intermitentes. Los datos se envían carácter a carácter, donde cada carácter es "empaquetado" entre un bit de inicio (que alerta al receptor) y uno o más bits de parada (que marcan el final). Este overhead de bits de control por cada carácter la hace menos eficiente para flujos de datos continuos, pero su simplicidad la hizo ideal para teclados y terminales antiguas.</p>
+                
+                <h4>Transmisión Síncrona</h4>
+                <p>Diseñada para volúmenes altos y constantes de datos. Aquí, no se envían caracteres sueltos, sino grandes bloques o tramas de datos. La sincronización se mantiene de forma continua mediante un reloj compartido (embedido en la señal o a través de un canal separado) o mediante complejos mecanismos de codificación (como Manchester) y algoritmos que permiten al receptor recuperar el reloj de la propia señal recibida. Al eliminar los bits de inicio/parada por cada carácter, la transmisión síncrona es mucho más eficiente y es la base de todas las redes de datos modernas, como Ethernet e Internet.</p>
+            </div>
+            
+            <div id="modos-operacion">
+                <h3>2.3. Modos de Operación</h3>
+                <p>Este principio define quién puede hablar y cuándo en un enlace de comunicación.</p>
+                
+                <ul>
+                    <li><strong>Simplex:</strong> La comunicación es estrictamente unidireccional, como una autopista de un solo sentido. Un dispositivo es siempre el transmisor y el otro siempre el receptor. Ejemplos clásicos son la radiodifusión tradicional o la comunicación con una impresora en configuraciones muy simples.</li>
+                    <li><strong>Semidúplex (Half-Duplex):</strong> La comunicación es bidireccional, pero solo en un sentido a la vez, como un puente de un solo carril con semáforos. Ambos dispositivos pueden transmitir y recibir, pero deben turnarse. Cuando uno habla, el otro debe escuchar. Este modo es común en sistemas de radio walkie-talkie y en tecnologías de red antiguas.</li>
+                    <li><strong>Dúplex Completo (Full-Duplex):</strong> La comunicación es bidireccional y simultánea, como una autopista de varios carriles. Ambos dispositivos pueden transmitir y recibir al mismo tiempo sin interferencias. Esto se logra mediante canales de comunicación separados (pares de cables, frecuencias diferentes) o técnicas de cancelación de eco. El teléfono y las conexiones de red modernas (Ethernet, 4G/5G) operan en dúplex completo, permitiendo una conversación fluida y natural.</li>
+                </ul>
+            </div>
+            
+            <div id="deteccion-errores">
+                <h3>2.4. Detección y Corrección de Errores</h3>
+                <p>Ningún medio de transmisión es perfecto. El ruido térmico, las interferencias y la atenuación corrompen inevitablemente los bits durante el viaje. Para garantizar la integridad, se implementan mecanismos de control.</p>
+                
+                <h4>Detección de Errores</h4>
+                <p>El transmisor añade información redundante a los datos para que el receptor pueda verificar su validez.</p>
+                
+                <ul>
+                    <li><strong>Bit de Paridad:</strong> El método más simple. Añade un bit extra para que el número total de '1's sea par (paridad par) o impar (paridad impar). Solo puede detectar un número impar de errores; dos errores se anularían y pasarían desapercibidos.</li>
+                    <li><strong>Chequeo de Redundancia Cíclica (CRC):</strong> Una técnica mucho más poderosa y robusta. Trata el bloque de datos como un largo número binario y lo divide por un número predeterminado. El resto de esta división se envía como los bits de chequeo CRC. El receptor realiza la misma operación; si el resto no coincide, se ha detectado un error. El CRC es extremadamente efectivo para detectar ráfagas de errores y es omnipresente en las tramas de Ethernet, las células de ATM y los sistemas de almacenamiento.</li>
+                </ul>
+                
+                <h4>Corrección de Errores y Retransmisión</h4>
+                
+                <ul>
+                    <li><strong>ARQ (Automatic Repeat Request):</strong> Es la estrategia más común. Cuando el receptor detecta un error (usando CRC), simplemente descarta la trama y solicita automáticamente su retransmisión. Esto requiere un canal de retorno y un protocolo que gestione estas peticiones. Stop-and-Wait ARQ (envía una trama y espera confirmación) es simple pero lento. Go-Back-N ARQ y Selective Repeat ARQ son mecanismos más eficientes que permiten tener múltiples tramas "en vuelo" simultáneamente, mejorando drásticamente el rendimiento.</li>
+                    <li><strong>Códigos de Corrección de Errores (FEC - Forward Error Correction):</strong> Una técnica más avanzada donde el transmisor añade una cantidad mayor de bits redundantes, calculados con algoritmos complejos (como los códigos Hamming o Reed-Solomon). Esto permite al receptor no solo detectar errores, sino corregirlos por sí mismo, sin necesidad de retransmisión. El FEC es crucial en entornos con alta latencia o alta tasa de error, como las comunicaciones espaciales (sondas interplanetarias), transmisiones de satélite y medios de almacenamiento como CDs y DVDs.</li>
+                </ul>
+            </div>
+            
+            <div id="arquitectura-red">
+                <h3>2.5. Arquitectura de Red y Protocolos</h3>
+                <p>Para que dispositivos de diferentes fabricantes y tecnologías puedan comunicarse sin problemas, es necesario un conjunto de reglas y una arquitectura común. Los modelos de referencia OSI y TCP/IP proporcionan este marco.</p>
+                
+                <h4>Capa Física (Nivel 1)</h4>
+                <p>Es la capa más básica. Se ocupa de la transmisión de bits brutos a través del medio. Define las características mecánicas (conectores), eléctricas (niveles de voltaje), funcionales (qué pin hace qué) y procedimentales (establecimiento y liberación del enlace) necesarias para activar, mantener y desactivar el enlace físico.</p>
+                
+                <h4>Capa de Enlace de Datos (Nivel 2)</h4>
+                <p>Esta capa toma el flujo de bits crudo de la capa física y lo transforma en un enlace de datos fiable. Sus responsabilidades clave son:</p>
+                <ul>
+                    <li><strong>Direccionamiento Físico (MAC):</strong> Añade direcciones de hardware de origen y destino a la trama.</li>
+                    <li><strong>Control de Acceso al Medio (MAC):</strong> Gestiona cómo los dispositivos comparten un medio común (quién puede transmitir y cuándo).</li>
+                    <li><strong>Detección y, a veces, Corrección de Errores:</strong> Implementa las técnicas como CRC y ARQ descritas anteriormente.</li>
+                </ul>
+                
+                <h4>Capa de Red (Nivel 3)</h4>
+                <p>Esta capa es la responsable del "enrutamiento" lógico de los paquetes a través de múltiples redes, desde el origen hasta el destino final. Su función principal es el direccionamiento lógico (IP) y la determinación de la mejor ruta posible a través de la malla de redes interconectadas, manejando problemas como la congestión y la fragmentación de paquetes.</p>
+            </div>
+        </section>
+    </div>
+</body>
+</html>
